@@ -1,0 +1,15 @@
+v1 - criação do sistema -- git commit -m "Criação do sistema"
+v2 - add mudança -- git commit -m "primeira versão"
+v3 - git push origin backup
+v4 - PULL REQUST
+v5 - add mudança -- git commit -m "segunda versão"
+v6 - git push origin backup
+v7 - PULL REQUST
+v8 - add mudança -- git commit -m "terceira versão"
+v9 - git push origin backup
+v10 - PULL REQUST
+v11 - add mudança -- git commit -m "resolução de conflito"
+v12 - git push origin backup
+v13 - PULL REQUST
+v14 - teste -- git commit -m "Teste de sistema"
+v15 - git push origin main
